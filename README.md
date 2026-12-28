@@ -1,7 +1,7 @@
-# **Business Data Analysis for MyOperator - Technical Round**
+# **SaaS-customer-churn-analysis**
 
 **Project Overview**  
-In this project, I conducted a thorough **data analysis** for MyOperator's customer base. The goal was to gain insights into **customer churn**, identify engagement patterns, and propose strategies for optimization based on data-driven findings. This analysis helped understand key business metrics and provided actionable recommendations to enhance customer retention and product strategies.
+In this project, I conducted a thorough **data analysis** for a company's customer base. The goal was to gain insights into **customer churn**, identify engagement patterns, and propose strategies for optimization based on data-driven findings. This analysis helped understand key business metrics and provided actionable recommendations to enhance customer retention and product strategies.
 
 **Objective**  
 The project focused on identifying **root causes of churn**, analyzing customer behavior, and providing business solutions backed by data insights. By using **statistical analysis**, **data visualization**, and **predictive modeling**, the project aimed to provide meaningful recommendations to optimize customer engagement.
